@@ -1,0 +1,4 @@
+group,mean_auc_loss,min,max,blocks_positive
+terrain8,0.165,0.125,0.232,6
+lithology,0.003,-0.058,0.055,4
+road_widening,0.016,-0.008,0.051,4

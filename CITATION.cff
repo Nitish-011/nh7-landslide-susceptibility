@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite the paper and this repository."
+title: "NH-7 landslide susceptibility: code and derived data"
+type: software
+authors:
+  - family-names: "Kumar"
+    given-names: "Mukesh"
+    affiliation: "[Affiliation]"
+  - family-names: "Nitish"
+    affiliation: "[Affiliation]"
+version: "1.0.0"
+date-released: "2026-12-26"
+license: MIT
+repository-code: "https://github.com/Nitish-011/nh7-landslide-susceptibility"
+keywords:
+  - landslide susceptibility
+  - spatial cross-validation
+  - deep learning
+  - Uttarakhand
+  - NH-7
+preferred-citation:
+  type: article
+  title: "Spatially Validated Landslide Susceptibility along the Rishikesh–Joshimath Highway (NH-7), India: A Multi-Input CNN versus Simpler Models, and a Prototype Alert Design"
+  authors:
+    - family-names: "Kumar"
+      given-names: "Mukesh"
+    - family-names: "Nitish"
+  year: 2027

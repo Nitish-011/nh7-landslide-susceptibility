@@ -1,0 +1,242 @@
+{
+ "max_dist_to_route_m": 133.602472742315,
+ "route_km": 243.098023111009,
+ "seg_len_route": [
+  17.1,
+  6.74,
+  13.73,
+  31.75,
+  14.73,
+  12.31,
+  4.91,
+  9.35,
+  23.22,
+  22.13,
+  9.44,
+  5.97,
+  12.89,
+  12.86,
+  5.17,
+  6.64,
+  28.0,
+  6.16
+ ],
+ "spearman_vs_density": {
+  "RF-13 (C2)": {
+   "rho": 0.696594427244582,
+   "p": 0.0013184382796678938,
+   "n_runs": 3
+  },
+  "LR slope+relief (C11)": {
+   "rho": 0.4757481940144479,
+   "p": 0.0459785720312123,
+   "n_runs": 1
+  },
+  "MI-CNN (C3)": {
+   "rho": 0.4674922600619195,
+   "p": 0.050437519451044396,
+   "n_runs": 10
+  }
+ },
+ "table": [
+  {
+   "seg": 1,
+   "n": 48,
+   "slides": 23,
+   "length_km": 17.43,
+   "density": 1.3196,
+   "slides_table1": 23,
+   "RF-13 (C2)": 0.28,
+   "LR slope+relief (C11)": 0.5237,
+   "MI-CNN (C3)": 0.3209
+  },
+  {
+   "seg": 2,
+   "n": 34,
+   "slides": 20,
+   "length_km": 6.83,
+   "density": 2.9283,
+   "slides_table1": 20,
+   "RF-13 (C2)": 0.3865,
+   "LR slope+relief (C11)": 0.5391,
+   "MI-CNN (C3)": 0.3698
+  },
+  {
+   "seg": 3,
+   "n": 61,
+   "slides": 36,
+   "length_km": 13.86,
+   "density": 2.5974,
+   "slides_table1": 36,
+   "RF-13 (C2)": 0.32,
+   "LR slope+relief (C11)": 0.3883,
+   "MI-CNN (C3)": 0.3415
+  },
+  {
+   "seg": 4,
+   "n": 143,
+   "slides": 96,
+   "length_km": 32.51,
+   "density": 2.9529,
+   "slides_table1": 96,
+   "RF-13 (C2)": 0.529,
+   "LR slope+relief (C11)": 0.5783,
+   "MI-CNN (C3)": 0.6143
+  },
+  {
+   "seg": 5,
+   "n": 76,
+   "slides": 44,
+   "length_km": 14.94,
+   "density": 2.9451,
+   "slides_table1": 44,
+   "RF-13 (C2)": 0.523,
+   "LR slope+relief (C11)": 0.5263,
+   "MI-CNN (C3)": 0.6816
+  },
+  {
+   "seg": 6,
+   "n": 67,
+   "slides": 7,
+   "length_km": 12.47,
+   "density": 0.5613,
+   "slides_table1": 7,
+   "RF-13 (C2)": 0.3139,
+   "LR slope+relief (C11)": 0.3261,
+   "MI-CNN (C3)": 0.4329
+  },
+  {
+   "seg": 7,
+   "n": 29,
+   "slides": 4,
+   "length_km": 4.95,
+   "density": 0.8081,
+   "slides_table1": 4,
+   "RF-13 (C2)": 0.1648,
+   "LR slope+relief (C11)": 0.2334,
+   "MI-CNN (C3)": 0.0565
+  },
+  {
+   "seg": 8,
+   "n": 64,
+   "slides": 1,
+   "length_km": 9.42,
+   "density": 0.1062,
+   "slides_table1": 1,
+   "RF-13 (C2)": 0.2075,
+   "LR slope+relief (C11)": 0.2864,
+   "MI-CNN (C3)": 0.2004
+  },
+  {
+   "seg": 9,
+   "n": 133,
+   "slides": 17,
+   "length_km": 23.64,
+   "density": 0.7191,
+   "slides_table1": 17,
+   "RF-13 (C2)": 0.1864,
+   "LR slope+relief (C11)": 0.4633,
+   "MI-CNN (C3)": 0.3513
+  },
+  {
+   "seg": 10,
+   "n": 138,
+   "slides": 4,
+   "length_km": 22.49,
+   "density": 0.1779,
+   "slides_table1": 4,
+   "RF-13 (C2)": 0.1051,
+   "LR slope+relief (C11)": 0.3861,
+   "MI-CNN (C3)": 0.1608
+  },
+  {
+   "seg": 11,
+   "n": 59,
+   "slides": 3,
+   "length_km": 9.56,
+   "density": 0.3138,
+   "slides_table1": 3,
+   "RF-13 (C2)": 0.1035,
+   "LR slope+relief (C11)": 0.4799,
+   "MI-CNN (C3)": 0.1718
+  },
+  {
+   "seg": 12,
+   "n": 32,
+   "slides": 4,
+   "length_km": 6.07,
+   "density": 0.659,
+   "slides_table1": 4,
+   "RF-13 (C2)": 0.106,
+   "LR slope+relief (C11)": 0.5056,
+   "MI-CNN (C3)": 0.1432
+  },
+  {
+   "seg": 13,
+   "n": 77,
+   "slides": 2,
+   "length_km": 13.15,
+   "density": 0.1521,
+   "slides_table1": 2,
+   "RF-13 (C2)": 0.1138,
+   "LR slope+relief (C11)": 0.4628,
+   "MI-CNN (C3)": 0.1823
+  },
+  {
+   "seg": 14,
+   "n": 71,
+   "slides": 9,
+   "length_km": 13.05,
+   "density": 0.6897,
+   "slides_table1": 9,
+   "RF-13 (C2)": 0.1926,
+   "LR slope+relief (C11)": 0.517,
+   "MI-CNN (C3)": 0.3432
+  },
+  {
+   "seg": 15,
+   "n": 31,
+   "slides": 0,
+   "length_km": 5.24,
+   "density": 0.0,
+   "slides_table1": 0,
+   "RF-13 (C2)": 0.1651,
+   "LR slope+relief (C11)": 0.4316,
+   "MI-CNN (C3)": 0.1726
+  },
+  {
+   "seg": 16,
+   "n": 39,
+   "slides": 4,
+   "length_km": 6.74,
+   "density": 0.5935,
+   "slides_table1": 4,
+   "RF-13 (C2)": 0.2043,
+   "LR slope+relief (C11)": 0.3781,
+   "MI-CNN (C3)": 0.1022
+  },
+  {
+   "seg": 17,
+   "n": 119,
+   "slides": 32,
+   "length_km": 28.68,
+   "density": 1.1158,
+   "slides_table1": 32,
+   "RF-13 (C2)": 0.2993,
+   "LR slope+relief (C11)": 0.5896,
+   "MI-CNN (C3)": 0.1458
+  },
+  {
+   "seg": 18,
+   "n": 15,
+   "slides": 3,
+   "length_km": 6.33,
+   "density": 0.4739,
+   "slides_table1": 3,
+   "RF-13 (C2)": 0.2627,
+   "LR slope+relief (C11)": 0.6625,
+   "MI-CNN (C3)": 0.0497
+  }
+ ],
+ "counts_match_table1": true
+}

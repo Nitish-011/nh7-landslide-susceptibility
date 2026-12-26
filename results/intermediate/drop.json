@@ -1,0 +1,50 @@
+{
+ "no_elev_rf": {
+  "block_mean": 0.6767067355939098,
+  "pooled": 0.7848660990144636
+ },
+ "no_elev_gbm": {
+  "block_mean": 0.6789528122986789,
+  "pooled": 0.7588686056213627
+ },
+ "no_elev_lr": {
+  "block_mean": 0.6806139834381337,
+  "pooled": 0.8033465645870207
+ },
+ "no_lith_rf": {
+  "block_mean": 0.6864343499727619,
+  "pooled": 0.7821737658103008
+ },
+ "no_lith_gbm": {
+  "block_mean": 0.6863222637373653,
+  "pooled": 0.7607094605209413
+ },
+ "no_lith_lr": {
+  "block_mean": 0.6830895017325002,
+  "pooled": 0.785541975192272
+ },
+ "no_road_rf": {
+  "block_mean": 0.6606091793352976,
+  "pooled": 0.791974668607716
+ },
+ "no_road_gbm": {
+  "block_mean": 0.6908570917120793,
+  "pooled": 0.7690507360975831
+ },
+ "no_road_lr": {
+  "block_mean": 0.667809629228472,
+  "pooled": 0.7741156181159953
+ },
+ "slope_relief_only_rf": {
+  "block_mean": 0.6611003249756742,
+  "pooled": 0.6430630177731695
+ },
+ "slope_relief_only_gbm": {
+  "block_mean": 0.668479789393434,
+  "pooled": 0.5816005278537093
+ },
+ "slope_relief_only_lr": {
+  "block_mean": 0.7181812829048709,
+  "pooled": 0.7051559996229616
+ }
+}

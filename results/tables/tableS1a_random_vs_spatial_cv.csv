@@ -1,0 +1,4 @@
+model,random_cv_pooled,spatial_cv_pooled,inflation
+C0 LR-8,0.8,0.757,0.043
+C2 RF-13,0.866,0.802,0.064
+C8 GBM-13,0.859,0.772,0.087

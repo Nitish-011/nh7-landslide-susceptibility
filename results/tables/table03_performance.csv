@@ -1,0 +1,13 @@
+config,model,features,seeds,block_mean_auc,seed_sd,sd_across_blocks,pooled_oof_auc,pr_auc,brier_infold_platt
+C0,Logistic regression,8 terrain,1,0.673,0.0,0.048,0.757,0.526,0.177
+C10,Logistic regression,13 tabular,1,0.681,0.0,0.036,0.8,0.575,
+C1,Random Forest,8 terrain,10,0.667,0.004,0.048,0.774,0.545,0.155
+C2,Random Forest,13 tabular,10,0.68,0.003,0.059,0.802,0.537,0.147
+C7,Gradient boosting (LightGBM),8 terrain,10,0.688,0.004,0.035,0.748,0.497,
+C8,Gradient boosting (LightGBM),13 tabular,10,0.691,0.003,0.047,0.772,0.514,0.165
+C9,SVM (RBF),13 tabular,10,0.64,0.0,0.058,0.726,0.433,
+C3,MI-CNN,33x33 patch + 13 tabular,10,0.674,0.013,0.054,0.732,0.46,0.224
+C4,"CNN, patch only",33x33 patch,3,0.616,0.021,0.091,0.639,0.379,
+C5,Tabular network,13 tabular,10,0.661,0.009,0.042,0.788,0.517,
+C11,Logistic regression (post hoc),slope + local relief,1,0.718,0.0,0.052,0.705,0.365,
+C12,Logistic regression (post hoc),slope,1,0.707,0.0,0.057,0.705,0.362,

@@ -1,0 +1,14 @@
+comparison,delta_block_mean_auc,ci95_low,ci95_high,delta_pooled_auc,pooled_ci95_low,pooled_ci95_high,distinguishable
+C3_MICNN minus C1_RF8,0.007,-0.062,0.063,-0.041,-0.119,0.026,False
+C3_MICNN minus C2_RF13,-0.005,-0.073,0.049,-0.069,-0.143,-0.0,False
+C3_MICNN minus GBM13,-0.017,-0.078,0.037,-0.04,-0.123,0.032,False
+C3_MICNN minus C5_FCcode,0.014,-0.042,0.067,-0.055,-0.131,0.009,False
+C4_CNNpatch minus C1_RF8,-0.051,-0.142,0.019,-0.135,-0.258,0.028,False
+LR2 minus C2_RF13,0.039,-0.015,0.087,-0.096,-0.141,-0.045,False
+LR2 minus GBM13,0.027,-0.004,0.067,-0.067,-0.109,-0.014,False
+C2_RF13 minus C1_RF8,0.012,-0.021,0.041,0.028,0.003,0.05,False
+GBM13 minus C2_RF13,0.011,-0.022,0.04,-0.029,-0.05,-0.011,False
+LR13 minus C2_RF13,0.002,-0.047,0.044,-0.002,-0.033,0.024,False
+SVM13 minus C2_RF13,-0.039,-0.082,-0.004,-0.076,-0.119,-0.042,True
+C0_LR8 minus C1_RF8,0.006,-0.048,0.05,-0.017,-0.06,0.03,False
+GBM13 minus C1_RF8,0.024,-0.016,0.052,-0.001,-0.032,0.024,False

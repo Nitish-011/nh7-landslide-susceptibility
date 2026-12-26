@@ -1,0 +1,4 @@
+model,all13,no_elev,no_lith,no_road
+Random Forest,0.68,0.677,0.686,0.661
+Gradient boosting,0.691,0.679,0.686,0.691
+Logistic regression,0.681,0.681,0.683,0.668

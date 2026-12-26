@@ -1,0 +1,91 @@
+{
+ "C0_LR8": [
+  {
+   "seed": 0,
+   "brier_raw": 0.18951344352805088,
+   "brier_oof_platt": 0.1560090434072473,
+   "brier_infold_platt": 0.17721273169304336,
+   "mean_pred_raw": 0.4004618687620819,
+   "mean_pred_infold": 0.22923659463612167
+  }
+ ],
+ "C1_RF8": [
+  {
+   "seed": 0,
+   "brier_raw": 0.18036949386675352,
+   "brier_oof_platt": 0.1519387231714327,
+   "brier_infold_platt": 0.154145608500405,
+   "mean_pred_raw": 0.40595433190630437,
+   "mean_pred_infold": 0.25645889037688097
+  },
+  {
+   "seed": 1,
+   "brier_raw": 0.18109939626019259,
+   "brier_oof_platt": 0.15270633344139412,
+   "brier_infold_platt": 0.1549938602712391,
+   "mean_pred_raw": 0.4050762569135375,
+   "mean_pred_infold": 0.2582238076146202
+  },
+  {
+   "seed": 2,
+   "brier_raw": 0.17952777189745073,
+   "brier_oof_platt": 0.15240595156004322,
+   "brier_infold_platt": 0.15447038245365002,
+   "mean_pred_raw": 0.40187846664363575,
+   "mean_pred_infold": 0.2579153932504693
+  }
+ ],
+ "C2_RF13": [
+  {
+   "seed": 0,
+   "brier_raw": 0.16400275662226993,
+   "brier_oof_platt": 0.1480284007519426,
+   "brier_infold_platt": 0.14709420548202512,
+   "mean_pred_raw": 0.375693391685286,
+   "mean_pred_infold": 0.2641662842604223
+  },
+  {
+   "seed": 1,
+   "brier_raw": 0.16389398415261344,
+   "brier_oof_platt": 0.14784230233334186,
+   "brier_infold_platt": 0.146999124353745,
+   "mean_pred_raw": 0.37702331027868746,
+   "mean_pred_infold": 0.2622080571007181
+  },
+  {
+   "seed": 2,
+   "brier_raw": 0.16435105265154126,
+   "brier_oof_platt": 0.1484604499721658,
+   "brier_infold_platt": 0.1475595344783251,
+   "mean_pred_raw": 0.37455621202223227,
+   "mean_pred_infold": 0.26114645396029573
+  }
+ ],
+ "GBM13": [
+  {
+   "seed": 0,
+   "brier_raw": 0.17695369256041799,
+   "brier_oof_platt": 0.15409678111028258,
+   "brier_infold_platt": 0.1640127983065327,
+   "mean_pred_raw": 0.3409358423138219,
+   "mean_pred_infold": 0.23943688844781005
+  },
+  {
+   "seed": 1,
+   "brier_raw": 0.17550207732854725,
+   "brier_oof_platt": 0.15485447858015586,
+   "brier_infold_platt": 0.1651540772858382,
+   "mean_pred_raw": 0.3332391962337778,
+   "mean_pred_infold": 0.23567509601484382
+  },
+  {
+   "seed": 2,
+   "brier_raw": 0.17835141541711325,
+   "brier_oof_platt": 0.15598480315863486,
+   "brier_infold_platt": 0.1656298622842014,
+   "mean_pred_raw": 0.3371811818287968,
+   "mean_pred_infold": 0.23984762631908
+  }
+ ],
+ "reference_constant_prevalence": 0.1875
+}

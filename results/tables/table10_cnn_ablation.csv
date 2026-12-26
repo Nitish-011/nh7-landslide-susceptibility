@@ -1,0 +1,7 @@
+id,removed,seeds,block_mean_auc,delta_vs_C3,c3_seed_sd
+A1,curvature,2,0.682,0.008,0.013
+A2,TPI (300 m),2,0.691,0.017,0.013
+A3,lithology,2,0.663,-0.012,0.013
+A4,road widening,2,0.692,0.018,0.013
+A5,DEM patch (= C5),10,0.661,-0.014,0.013
+A6,aspect,2,0.685,0.011,0.013
